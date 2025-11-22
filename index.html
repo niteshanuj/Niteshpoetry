@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nepali Poet – Official Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        background: #0b0b0d;
+        color: #eaeaea;
+        font-family: 'Noto Serif Devanagari', serif;
+    }
+
+    /* Navbar */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 40px;
+        background: rgba(0,0,0,0.6);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 100;
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255,215,0,0.2);
+    }
+    nav a {
+        color: #e6c166;
+        margin-left: 20px;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 500;
+    }
+    nav a:hover {
+        color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+        height: 95vh;
+        background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+                    url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1350&q=80');
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 0 20px;
+    }
+    .hero h1 {
+        font-size: 48px;
+        color: #f1e5b1;
+        margin-bottom: 10px;
+        text-shadow: 0 0 10px rgba(255,215,0,0.5);
+    }
+    .hero p {
+        font-size: 22px;
+        color: #d5d5d5;
+        max-width: 700px;
+        margin: auto;
+    }
+    .btn {
+        margin-top: 25px;
+        padding: 12px 25px;
+        background: #c9a03f;
+        border: none;
+        border-radius: 8px;
+        color: #000;
+        font-size: 18px;
+        cursor: pointer;
+        font-family: 'Poppins', sans-serif;
+    }
+    .btn:hover {
+        background: #e7b850;
+    }
+
+    /* Section Style */
+    section {
+        max-width: 1000px;
+        margin: auto;
+        padding: 80px 20px;
+    }
+    h2 {
+        color: #f9d87c;
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 32px;
+        border-bottom: 2px solid #f9d87c;
+        display: inline-block;
+        padding-bottom: 10px;
+    }
+
+    /* Poems Grid */
+    .poem-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .poem-box {
+        padding: 20px;
+        background: #141418;
+        border: 1px solid rgba(255,215,0,0.2);
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+    .poem-box:hover {
+        transform: translateY(-5px);
+        border-color: #e7c76e;
+    }
+    .poem-box h3 {
+        color: #ffd972;
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+    .poem-box p {
+        color: #cfcfcf;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* Contact Form */
+    form input, form textarea {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        background: #1a1a1d;
+        border: 1px solid #444;
+        border-radius: 6px;
+        color: white;
+        font-size: 16px;
+    }
+
+    form button {
+        background: #c9a03f;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    footer {
+        text-align: center;
+        color: #b3b3b3;
+        padding: 20px;
+        background: #0a0a0c;
+        border-top: 1px solid rgba(255,215,0,0.15);
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <div style="color:#e6c166; font-size:20px; font-weight:600;">Nepali Poet</div>
+    <div>
+        <a href="#poems">Poems</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>मेरो कविता संसार</h1>
+    <p>शब्दहरूले बनाएको ब्रम्हाण्डमा तपाईँलाई स्वागत छ — जहाँ भावनाहरू कविता बन्छन्, र कविता अनुभूति।</p>
+    <button class="btn" onclick="window.location='#poems'">Read Poems</button>
+</section>
+
+<section id="poems">
+    <h2>कविताहरू</h2>
+    <div class="poem-grid">
+
+        <div class="poem-box">
+            <h3>कविता शीर्षक १</h3>
+            <p>यहाँ तपाईंको कविता राख्नुहोस्…</p>
+        </div>
+
+        <div class="poem-box">
+            <h3>कविता शीर्षक २</h3>
+            <p>यहाँ तपाईंको कविता राख्नुहोस्…</p>
+        </div>
+
+        <div class="poem-box">
+            <h3>कविता शीर्षक ३</h3>
+            <p>यहाँ तपाईंको कविता राख्नुहोस्…</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>मेरो बारेमा</h2>
+    <p style="color:#d1d1d1; text-align:center; max-width:700px; margin:auto;">
+        यहाँ तपाईँको बायोग्राफी राख्नुहोस् — लेखक, कवि, सिर्जनात्मक यात्राबारे केही लाइनहरू।
+    </p>
+</section>
+
+<section id="contact">
+    <h2>सम्पर्क</h2>
+    <form>
+        <input type="text" placeholder="नाम" required>
+        <input type="email" placeholder="इमेल" required>
+        <textarea placeholder="सन्देश लेख्नुहोस्…" rows="5"></textarea>
+        <button>पठाउनुहोस्</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 Nepali Poet – All Rights Reserved.
+</footer>
+
+</body>
+</html>
